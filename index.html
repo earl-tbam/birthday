@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <meta name="description" content="A beautiful mobile web page to wish a loved one a happy birthday.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="hearts-container"></div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero glass-panel fade-in-up" id="hero-section">
+            <!-- Carousel Background -->
+            <div class="hero-carousel">
+                <div class="carousel-track">
+                    <img src="assets/images/pookie1.JPG" class="carousel-slide active" alt="Pookie 1">
+                    <img src="assets/images/pookie2.JPG" class="carousel-slide" alt="Pookie 2">
+                    <img src="assets/images/pookie3.JPG" class="carousel-slide" alt="Pookie 3">
+                    <img src="assets/images/pookie4.JPG" class="carousel-slide" alt="Pookie 4">
+                    <img src="assets/images/pookie5.JPG" class="carousel-slide" alt="Pookie 5">
+                </div>
+                <div class="carousel-overlay"></div>
+            </div>
+
+            <div id="confetti-container"></div>
+
+            <div class="hero-content">
+                <h1 class="title">Happy<br>Birthday</h1>
+                <h2 class="subtitle">Pookie!</h2>
+                <p class="message">You light up my world every day. Wishing you a birthday as breathtaking and
+                    amazing as you are. I love you!</p>
+            </div>
+
+            <div class="scroll-indicator">
+                <!-- <span>Scroll for memories</span> -->
+                <div class="arrow">↓</div>
+            </div>
+        </section>
+
+        <!-- Sarcastic Section -->
+        <section class="sarcastic glass-panel slide-in-right" id="sarcastic-section">
+            <h3 class="section-title">Why I Keep You Around 😉</h3>
+            <ul class="sarcastic-list">
+                <li>You're kinda cute (I guess).</li>
+                <li>I like all your rants.</li>
+                <li>You're the only person that annoys me and still gets away with it.</li>
+                <!-- <li>Honestly, you're the best thing that ever happened to me. Happy Birthday big head ❤️</li> -->
+            </ul>
+        </section>
+
+        <!-- Video Message Container -->
+        <section class="video-message glass-panel slide-in-left" id="video-section">
+            <!-- <h3 class="section-title">A Special Message</h3> -->
+            <div class="video-container">
+                <!-- Using a generic placeholder video link for demonstration -> user can replace -->
+                <video id="birthday-video" controls poster="assets/images/balloons.png" preload="none">
+                    <source src="assets/video/0220.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Footer Sign-off -->
+        <footer class="footer glass-panel fade-in-up" id="footer-section">
+            <p class="sign-off">Enjoy your day Sweetie!</p>
+            <!-- <p class="sender-name">[Your Name]</p> -->
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
